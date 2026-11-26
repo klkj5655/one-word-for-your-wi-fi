@@ -3,7 +3,8 @@
 // Node 22, standard library only. The program writes the single entry
 // line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when set).
 // The line itself is the whole entry: one word that says everything
-// about the Wi-Fi.
+// about the Wi-Fi. Output is deterministic: the same line, the same
+// file, every run.
 import { mkdirSync, writeFileSync } from 'node:fs';
 const LINE = "Betrayal";
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
